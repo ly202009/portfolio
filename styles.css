@@ -15,6 +15,7 @@ body *{
   font-size: 1rem;
 }
 
+
 .hero{
   justify-content: center;
   align-items: center;
@@ -180,7 +181,12 @@ body *{
   border: 1px solid grey;
   object-fit: cover;
   border-radius: 10px;
-  display: block
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.project img:hover{
+  transform: scale(1.08);
 }
 
 .contact{

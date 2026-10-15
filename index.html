@@ -11,6 +11,7 @@
     <title>LiwenYao</title>
     <script src="/js/spinning-icons.js" defer></script>
     <script src="/js/contact-form.js" defer></script>
+    <!-- <script src="/js/scroll-snap.js" defer></script> -->
     <link href="styles.css" rel="stylesheet">
 </head>
 <body>
@@ -42,7 +43,6 @@
             </div>
         </div>
     </div>
-
     <div id="projects" class="projects top">
         <div class="project-section-header">Projects</div>
         <div class="project">
@@ -54,19 +54,7 @@
                 <a target="_blank" rel="noopener noreferrer" href="https://liwenyao.ca">Live Demo</a>
                 <!-- Maybe add tags for tools + languages used and a better links system (ref to other websites) -->
             </div>
-            <img src="https://raw.githubusercontent.com/ly202009/portfolio/079b6603e5388227443f7cec65cf2ebbe600684c/assets/portfolio.gif">
-            
-        </div>
-        <div class="project">
-            <div class="project-text">
-                <div class="project-header">You Again?</div>
-                <div class="project-body">A time loop puzzle platformer. Each loop, your past lives can either make things much more difficult or aid you in beating the level.<br><br>
-                    Made for the GMTK 2025 game jam in Unity with C#.</div>
-                <a target="_blank" rel="noopener noreferrer" href="https://github.com/ly202009/GMTK-2025-You-Again">Github Repository</a>
-                <a target="_blank" rel="noopener noreferrer" href="https://plasman3050.itch.io/you-again">Live Demo</a>
-            </div>
-            <img src="https://raw.githubusercontent.com/ly202009/portfolio/079b6603e5388227443f7cec65cf2ebbe600684c/assets/you_again.gif">
-            
+            <img src="https://raw.githubusercontent.com/ly202009/portfolio/079b6603e5388227443f7cec65cf2ebbe600684c/assets/portfolio.gif" href="liwenyao.ca">
         </div>
         <div class="project">
             <div class="project-text">
@@ -87,6 +75,16 @@
         </div>
         <div class="project">
             <div class="project-text">
+                <div class="project-header">You Again?</div>
+                <div class="project-body">A time loop puzzle platformer. Each loop, your past lives can either make things much more difficult or aid you in beating the level.<br><br>
+                    Made for the GMTK 2025 game jam in Unity with C#.</div>
+                <a target="_blank" rel="noopener noreferrer" href="https://github.com/ly202009/GMTK-2025-You-Again">Github Repository</a>
+                <a target="_blank" rel="noopener noreferrer" href="https://plasman3050.itch.io/you-again">Live Demo</a>
+            </div>
+            <img src="https://raw.githubusercontent.com/ly202009/portfolio/079b6603e5388227443f7cec65cf2ebbe600684c/assets/you_again.gif">    
+        </div>
+        <div class="project">
+            <div class="project-text">
                 <div class="project-header">KNN Project</div>
                 <div class="project-body">A capstone project directed towards the goal of making a working content recommendation algorithm, similar to the kinds on social media platforms. With Python, datasets from kaggle, 270,000+ users and 24,000+ animes, it can predict with an optimized K=150, an average error rate of 2.2 on a scale of 10, and an RMSE of 3.17.</div>
                 <a target="_blank" rel="noopener noreferrer" href="https://github.com/ly202009/KNN-system">Github Repository</a>
@@ -103,7 +101,6 @@
             <img src="assets/Enigma.png">
         </div>
     </div>
-    
     <div id="contact" class="contact top">
         <div class="contact-header">Contact</div>
         <form id="contactForm">
@@ -113,12 +110,16 @@
             <textarea id="message" name="message" placeholder="Write something..." style="height:200px;"></textarea>
 
             <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="false" style="position:absolute; left: -9999px;">
-            
+
             <button type="submit">Submit</button>
 
         </form>
         <div id="status"></div>
     </div>
-    <footer>LiwenYao.ca™ Designed by me</footer>
+    <footer>LiwenYao.ca™ Designed by me
+        <a href="https://github.com/ly202009">
+            <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="Description" style="width: 1rem; display: inline;">
+        </a>
+    </footer>
 </body>
 </html>
