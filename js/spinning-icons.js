@@ -2,7 +2,7 @@ const minScale = 0.5;
 const maxScale = 1;
 const minOpacity = 0.5;
 const maxOpacity = 1;
-var rotationSpeed = 0.002;
+var rotationSpeed = 0.25;
 
 const container = document.querySelector(".about-icons");
 
@@ -22,12 +22,15 @@ function calculateCarousel(rotation, icon, total){
   icon.style.opacity = minOpacity + (maxOpacity - minOpacity) * depthRatio;
 }
 
-let rotation = 0; // initial rotation
 const icons = document.querySelectorAll(".about-icon");
 
-function animate(rotation){ // why was this so hard to figure out
+let lastTime = 0;
+
+function updateSpin(timestamp, rotation){ // why was this so hard to figure out
+  const deltaTime = (timestamp - lastTime)/1000;
+  lastTime = timestamp;
   icons.forEach((icon) => calculateCarousel(rotation, icon, icons.length));
-  requestAnimationFrame(() => animate(rotation+rotationSpeed));
+  requestAnimationFrame((timestamp) => updateSpin(timestamp, rotation+(rotationSpeed * deltaTime))); // Modified to calculate the amount of rotation in radians per second
 }
 
-animate(rotation);
+updateSpin(0, 0);
